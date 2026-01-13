@@ -1,0 +1,15 @@
+# AI Basics Algorithms - Dependencies
+# This project uses only Python standard library modules.
+# No external packages are required.
+
+# Standard library modules used:
+# - typing (for type hints)
+# - collections (deque)
+# - heapq (priority queues)
+# - dataclasses (Edge class)
+
+# If you add external dependencies in the future, list them here.
+# Example:
+# numpy>=1.24.0
+# matplotlib>=3.7.0
+
